@@ -1,0 +1,4 @@
+git init
+git add index.html
+git commit -m "primer prototipo"
+git branch -M main
